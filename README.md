@@ -1,0 +1,2 @@
+# WindowAnchor.public
+WindowAnchor release
